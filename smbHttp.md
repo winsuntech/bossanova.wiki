@@ -1,6 +1,6 @@
  USER: username   
        password  
- SHARE:filename
+ SHARE:filename  
        writable  
-       readable
-       unvailable
+       readable  
+       unvailable  
