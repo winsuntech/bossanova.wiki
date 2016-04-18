@@ -1,6 +1,7 @@
+ 
  USER: username   
        password  
  SHARE:filename  
-:: writable  
-::readable  
+       writable  
+       readable  
        unvailable  
