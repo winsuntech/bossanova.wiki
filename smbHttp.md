@@ -1,12 +1,21 @@
 ```
 USER:  
   username   
-  password  
+  password 
 SHARE:
+  unvailable  yes/no 
+ADDSHARE:
   showname 
   filepath
   guestok
   writable  
   readable  
-  unvailable 
+DELSHARE
+  showname
+MODSHARE
+  showname 
+  filepath
+  guestok
+  writable  
+  readable  
 ```
