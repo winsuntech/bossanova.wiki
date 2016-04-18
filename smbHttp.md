@@ -3,9 +3,9 @@ USER:
   username   
   password 
 SHARE:
-  unvailable  yes/no 
+  unvailable   //samba是否可用 
 ADDSHARE:
-  showname 
+  showname   //对外显示名称
   filepath
   guestok
   writable  
