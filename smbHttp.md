@@ -1,5 +1,5 @@
 
- USER:
+ USER:  
  username   
  password  
  SHARE:filename  
