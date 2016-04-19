@@ -3,7 +3,10 @@ USER:
   username   
   password 
 SHARE:
-  available   //samba是否可用 yes no
+  writelist
+  readlist
+  enable   //samba是否可用 yes no
+
 ADDSHARE:
   showname   //对外显示名称
   filepath
