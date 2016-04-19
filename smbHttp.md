@@ -1,5 +1,31 @@
 ```
-USER:  
+# USER API
+```
+GET /users
+[
+  {
+    uuid: uuid
+    username: string,
+    password: string
+  },
+  {
+    ...
+  }
+]
+
+POST /users
+{
+  uuid: uuid
+  username: string
+  password: string
+}
+
+return
+status 200
+status 40?
+status 500
+```
+
   username   
   password 
 SHARE:
