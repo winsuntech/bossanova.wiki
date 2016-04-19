@@ -52,6 +52,17 @@ string validation: uuid, username, pathString, path exist
 
 writelist/readlist contains valid uuid
 
+uuid: uuid validator
+
+username, sharename: all lowercase, [a-z][0-9][:underscore:], must started with [a-z], total length < 32
+
+### Conflict
+
+all username must be unique
+all sharename must be unique, including homeshare
+
+
+
 
 
 
