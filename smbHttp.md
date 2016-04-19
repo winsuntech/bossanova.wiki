@@ -62,7 +62,22 @@ all username must be unique
 all sharename must be unique, including homeshare
 
 
+```
+GET /config
 
+return a previous config or `{}`
+
+POST /config
+
+1. current status: stopped. POST a valid json file start the service
+2. current status: started/running. POST a valid json file reload/restart the service
+3. current status: started. POST {} json file stop the service
+4. current status: stopped. POST {} no action
+
+GET /status
+
+return { status: "Started" | "Stopped" }
+```
 
 
 
