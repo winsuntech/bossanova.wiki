@@ -1,4 +1,3 @@
-```
 # USER API
 ```
 GET /users
@@ -47,4 +46,3 @@ MODSHARE
   guestok
   writable  
   readable  
-```
