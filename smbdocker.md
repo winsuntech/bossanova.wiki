@@ -12,3 +12,7 @@ $ apt-get install uuid-runtime    //uuidgen
 ```
 $ sudo docker commit samba ubuntusmb:v1.1
 ```
+###New Container
+```
+docker run -ti --name samba -p 137-139:137-139 -p 445:445 -p 3005:3005 ubuntusmb:v1.1
+```
