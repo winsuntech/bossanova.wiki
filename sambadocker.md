@@ -10,5 +10,5 @@ $ apt-get install uuid-runtime
 ```
 ###New Image
 ```
-sudo docker commit samba ubuntusmb:v1.1
+$ sudo docker commit samba ubuntusmb:v1.1
 ```
