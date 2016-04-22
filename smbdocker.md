@@ -4,9 +4,9 @@ $ docker pull ubuntu:14.04
 $ docker run -ti --name samba ubuntun:14.04
 $ curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
-$ npm install nodemon -g
-$ apt-get install libattr1-dev
-$ apt-get install uuid-runtime
+$ npm install nodemon -g           //hot reload nodemon
+$ apt-get install libattr1-dev    //xattr.h
+$ apt-get install uuid-runtime    //uuidgen
 ```
 ###New Image
 ```
