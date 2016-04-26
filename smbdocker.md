@@ -1,4 +1,4 @@
-###Env in Docker
+### Env in Docker
 ```
 $ docker pull ubuntu:14.04
 $ docker run -ti --name samba ubuntun:14.04
@@ -8,11 +8,15 @@ $ npm install nodemon -g           //hot reload nodemon
 $ apt-get install libattr1-dev    //xattr.h
 $ apt-get install uuid-runtime    //uuidgen
 ```
-###New Image
+### New Image
 ```
 $ sudo docker commit samba ubuntusmb:v1.1
 ```
-###New Container
+### New Container
 ```
 docker run -ti --name samba -p 137-139:137-139 -p 445:445 -p 3005:3005 ubuntusmb:v1.1
+```
+### Test
+```
+npm install -g mocha
 ```
