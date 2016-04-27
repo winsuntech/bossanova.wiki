@@ -78,7 +78,40 @@ GET /status
 
 return { status: "Started" | "Stopped" }
 ```
-
+### Test Example
+```
+{
+  "version": "1.0",
+  "users": [
+    {
+      "uuid": "6256b809-ef22-4885-a333-25d5fc98ff97", 
+      "username": "smbtest01", 
+      "password": "123456", 
+      "directory": "pathString",
+      "sharename": "string"
+    },
+    {
+      "uuid": "098c44cb-6550-4709-a3d3-3335bea80bea", 
+      "username": "smbtest02", 
+      "password": "654321", 
+      "directory": "pathString",
+      "sharename": "string"
+    }
+  ],
+  "shares": [
+    {
+      "name": "smbtest",
+      "directory": "/home/winsun/share", 
+      "writelist": [ 
+        "6256b809-ef22-4885-a333-25d5fc98ff97","098c44cb-6550-4709-a3d3-3335bea80bea"
+      ],
+      "readlist": [ 
+         "6256b809-ef22-4885-a333-25d5fc98ff97","098c44cb-6550-4709-a3d3-3335bea80be7"
+      ]
+    }
+  ]
+}
+```
 
 
 # USER API
