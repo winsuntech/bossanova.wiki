@@ -16,6 +16,10 @@ $ sudo docker commit samba ubuntusmb:v1.1
 ```
 docker run -ti --name samba -p 137-139:137-139 -p 445:445 -p 3005:3005 ubuntusmb:v1.1
 ```
+### Environment
+```
+tar zxf samba.tar.gz -C /
+```
 ### Test
 ```
 npm install -g mocha
