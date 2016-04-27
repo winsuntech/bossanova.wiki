@@ -15,15 +15,16 @@ $ sudo docker commit samba ubuntusmb:v1.1
 ### New Container
 ```
 docker run -ti --name samba -p 137-139:137-139 -p 445:445 -p 3005:3005 ubuntusmb:v1.1
+docker cp bossanova samba:/samba
+docker cp samba.tar.gz samba:/samba
 ```
 ### Environment
 ```
-docker cp samba.tar.gz samba:/samba
+cd /samba
 tar zxf samba.tar.gz -C /
-docker cp bossanova samba:/samba
-cp /samba/bossanova/etc/init.d/sambactl /etc/init.d/
-node client.js
-nodemon smbexpress.js
+cp bossanova/etc/init.d/sambactl /etc/init.d/
+node bossanova/client.js
+nodemon bossanova/smbexpress.js
 ```
 ### Test
 ```
