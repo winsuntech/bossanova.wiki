@@ -18,7 +18,10 @@ docker run -ti --name samba -p 137-139:137-139 -p 445:445 -p 3005:3005 ubuntusmb
 ```
 ### Environment
 ```
+docker cp samba.tar.gz samba:/samba
 tar zxf samba.tar.gz -C /
+docker cp bossanova samba:/samba
+cp /samba/bossanova/etc/init.d/sambactl /etc/init.d/
 ```
 ### Test
 ```
