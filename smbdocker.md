@@ -22,6 +22,8 @@ docker cp samba.tar.gz samba:/samba
 tar zxf samba.tar.gz -C /
 docker cp bossanova samba:/samba
 cp /samba/bossanova/etc/init.d/sambactl /etc/init.d/
+node client.js
+nodemon smbexpress.js
 ```
 ### Test
 ```
