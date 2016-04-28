@@ -20,11 +20,12 @@ docker cp samba.tar.gz samba:/samba
 ```
 ### Environment
 ```
-cd /samba
-tar zxf samba.tar.gz -C /
-cp bossanova/etc/init.d/sambactl /etc/init.d/
-node bossanova/client.js
-nodemon bossanova/smbexpress.js
+$ cd /samba
+$ tar zxf samba.tar.gz -C /
+$ cp bossanova/etc/init.d/sambactl /etc/init.d/
+$ npm install
+$ node bossanova/client.js
+$ nodemon bossanova/smbexpress.js
 ```
 ### Test
 ```
