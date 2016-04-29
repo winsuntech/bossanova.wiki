@@ -101,7 +101,7 @@ return { status: "Started" | "Stopped" }
   "shares": [
     {
       "name": "smbtest",
-      "directory": "/samba", 
+      "directory": "/tmp", 
       "writelist": [ 
         "6256b809-ef22-4885-a333-25d5fc98ff97","098c44cb-6550-4709-a3d3-3335bea80bea"
       ],
